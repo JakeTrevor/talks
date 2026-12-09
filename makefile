@@ -1,3 +1,6 @@
+p-and-p-guppy: plug-and-play/guppy.typ
+	typst compile plug-and-play/guppy.typ out/plug-and-play-guppy.pdf
+
 p-and-p-plug: plug-and-play/plug.typ
 	typst compile plug-and-play/plug.typ out/plug-and-play-plug.pdf
 
